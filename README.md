@@ -1,15 +1,23 @@
-# CloudSimple is now Free!
+# CloudSimple
 
-After several years of development, we decided to make CloudSimple Free and Open Source.
+Connect your SAP system to Google Sheets with a Chrome extension. Read and write SAP data directly from your spreadsheet.
 
-At Mindset, we've been hyper-focused on building Fiori apps and SAP Design Thinking in our AppHaus, so haven't had a lot of time to focus on this project.
+## What it does
 
-We hope you enjoy it!
+CloudSimple is a Chrome extension that bridges SAP and Google Sheets. Once installed, you can pull live data from your SAP system into a spreadsheet, work with it there, and push changes back. No middleware, no export/import cycles.
 
-Here is a link if you forgot it:
+## Install
 
-https://chrome.google.com/webstore/detail/cloudsimple/loggpphobmmoingcdnliadpoogfanmbf?utm_source=permalink
+Install from the [Chrome Web Store](https://chrome.google.com/webstore/detail/cloudsimple/loggpphobmmoingcdnliadpoogfanmbf).
 
-## Demo Server
+## Demo
 
-Feel free to contact NaveenRokkam@mindsetconsulting.com for Demo Server credentials
+Contact jonathanbragg@mindsetconsulting.com for demo server credentials and a walkthrough.
+
+## License
+
+Open source. See repository for license details.
+
+## Maintained by
+
+[Mindset Consulting](https://mindsetconsulting.com)
